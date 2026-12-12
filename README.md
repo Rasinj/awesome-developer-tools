@@ -325,6 +325,7 @@ Tools for designing, building, testing, and documenting APIs including REST, Gra
 - **[Hoppscotch](https://hoppscotch.io/)** - Open-source API development ecosystem
 - **[HTTPie](https://httpie.io/)** - Command-line HTTP client
 - **[curl](https://curl.se/)** - Command-line tool for transferring data
+- **[Kunavo AI API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser)** - Inspect redacted API errors to distinguish rate limits, quota issues and invalid endpoints
 
 
 ### API Documentation

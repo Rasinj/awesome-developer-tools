@@ -219,6 +219,7 @@
 - Hoppscotch: https://hoppscotch.io/
 - HTTPie: https://httpie.io/
 - curl: https://curl.se/
+- Kunavo AI API Error Diagnoser: https://kunavo.com/tools/api-error-diagnoser
 
 ### API Documentation
 - Swagger/OpenAPI: https://swagger.io/
