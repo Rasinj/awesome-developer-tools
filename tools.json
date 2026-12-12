@@ -934,6 +934,11 @@
               "name": "curl",
               "url": "https://curl.se/",
               "description": "Command-line tool for transferring data"
+            },
+            {
+              "name": "Kunavo AI API Error Diagnoser",
+              "url": "https://kunavo.com/tools/api-error-diagnoser",
+              "description": "Inspect redacted API errors to distinguish rate limits, quota issues and invalid endpoints"
             }
           ]
         },
