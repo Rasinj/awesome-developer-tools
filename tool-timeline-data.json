@@ -6617,7 +6617,27 @@
         "AI-powered IDEs",
         "Code analysis"
       ],
-      "tools": []
+      "tools": [
+        {
+          "name": "Windows Setup Doctor",
+          "url": "https://github.com/uniqueopensource/windowssetupdoctor",
+          "description": "Checks Python, pip, Node.js, and npm setup on Windows without changing it",
+          "birth_year": 2026,
+          "era": "ai",
+          "trend": "rising",
+          "category": "Terminal & Shell",
+          "subcategory": "Development Tools",
+          "metrics": {
+            "adoption_score": 60,
+            "community_size": "Medium",
+            "learning_curve": "Moderate"
+          },
+          "github_info": {
+            "owner": "uniqueopensource",
+            "repo": "windowssetupdoctor"
+          }
+        }
+      ]
     }
   },
   "evolution_chains": [
@@ -7003,22 +7023,22 @@
     }
   ],
   "statistics": {
-    "total_tools": 396,
+    "total_tools": 397,
     "tools_by_era": {
       "unix": 4,
       "internet": 9,
       "web": 74,
       "mobile": 282,
       "cloud": 27,
-      "ai": 0
+      "ai": 1
     },
     "tools_by_trend": {
-      "rising": 25,
+      "rising": 26,
       "stable": 285,
       "declining": 86
     },
     "average_age": 2013,
-    "newest_tool_year": 2023,
+    "newest_tool_year": 2026,
     "oldest_tool_year": 1976
   }
 }

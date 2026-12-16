@@ -462,6 +462,11 @@
               "name": "visidata",
               "url": "https://visidata.org/",
               "description": "Terminal spreadsheet multitool for exploring and arranging data"
+            },
+            {
+              "name": "Windows Setup Doctor",
+              "url": "https://github.com/uniqueopensource/windowssetupdoctor",
+              "description": "Checks Python, pip, Node.js, and npm setup on Windows without changing it"
             }
           ]
         },
