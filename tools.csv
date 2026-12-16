@@ -73,6 +73,7 @@ Terminal & Shell,Development Tools,hyperfine,https://github.com/sharkdp/hyperfin
 Terminal & Shell,Development Tools,watchexec,https://watchexec.github.io/,File watcher that runs commands when files change with flexible filtering
 Terminal & Shell,Development Tools,lazydocker,https://github.com/jesseduffield/lazydocker,Terminal UI for Docker and Docker Compose with container management
 Terminal & Shell,Development Tools,visidata,https://visidata.org/,Terminal spreadsheet multitool for exploring and arranging data
+Terminal & Shell,Development Tools,Windows Setup Doctor,https://github.com/uniqueopensource/windowssetupdoctor,"Checks Python, pip, Node.js, and npm setup on Windows without changing it"
 Terminal & Shell,Productivity & Workflow,direnv,https://direnv.net/,Loads and unloads environment variables based on current directory
 Terminal & Shell,Productivity & Workflow,tldr,https://github.com/tldr-pages/tldr,Collaborative cheatsheets providing simplified examples for console commands
 Terminal & Shell,Productivity & Workflow,lnav,https://lnav.org/,Advanced log file navigator with automatic format detection and SQL querying

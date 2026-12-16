@@ -107,6 +107,7 @@
 - watchexec: https://watchexec.github.io/
 - lazydocker: https://github.com/jesseduffield/lazydocker
 - visidata: https://visidata.org/
+- Windows Setup Doctor: https://github.com/uniqueopensource/windowssetupdoctor
 
 ### Productivity & Workflow
 - direnv: https://direnv.net/

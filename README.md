@@ -169,6 +169,7 @@ Command-line interfaces, terminal emulators, shells, and utilities that enhance 
 - **[watchexec](https://watchexec.github.io/)** - File watcher that runs commands when files change with flexible filtering
 - **[lazydocker](https://github.com/jesseduffield/lazydocker)** - Terminal UI for Docker and Docker Compose with container management
 - **[visidata](https://visidata.org/)** - Terminal spreadsheet multitool for exploring and arranging data
+- **[Windows Setup Doctor](https://github.com/uniqueopensource/windowssetupdoctor)** - Checks Python, pip, Node.js, and npm setup on Windows without changing it
 
 
 ### Productivity & Workflow
