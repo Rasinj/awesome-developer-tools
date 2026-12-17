@@ -17,6 +17,7 @@ from urllib.parse import urlparse
 
 # Historical data for major tools (year of first release)
 TOOL_BIRTH_YEARS = {
+    "twinfork": 2026,  # v0.1.0: github.com/uniqueopensource/TwinFork/releases/tag/v0.1.0
     # Editors & IDEs
     "vim": 1991,
     "neovim": 2014,

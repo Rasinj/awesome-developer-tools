@@ -117,6 +117,7 @@ Testing,Testing Frameworks,JUnit,https://junit.org/,Unit testing framework for J
 Testing,Testing Utilities,Faker.js,https://fakerjs.dev/,Generate massive amounts of fake data
 Testing,Testing Utilities,Storybook,https://storybook.js.org/,Tool for building UI components in isolation
 Testing,Testing Utilities,Testing Library,https://testing-library.com/,Simple testing utilities for DOM testing
+Testing,Testing Utilities,TwinFork,https://github.com/uniqueopensource/TwinFork,Branch local test environments and replay shortened failing scenarios
 Debugging & Profiling,Debuggers,Chrome DevTools,https://developer.chrome.com/docs/devtools/,Web debugging tools
 Debugging & Profiling,Debuggers,React Developer Tools,https://react.dev/learn/react-developer-tools,Browser extension for debugging React
 Debugging & Profiling,Debuggers,Vue.js DevTools,https://devtools.vuejs.org/,Browser extension for debugging Vue.js
