@@ -54,6 +54,9 @@
 - Git LFS: https://git-lfs.com/
 - commitizen: https://commitizen-tools.github.io/commitizen/
 - semantic-release: https://semantic-release.gitbook.io/
+- Worktrunk: https://worktrunk.dev/
+- git-absorb: https://github.com/tummychow/git-absorb
+- Difftastic: https://difftastic.wilfred.me.uk/
 
 ## Terminal & Shell
 
@@ -71,10 +74,12 @@
 - Zsh: https://www.zsh.org/
 - Oh My Zsh: https://ohmyz.sh/
 - Starship: https://starship.rs/
+- Atuin: https://atuin.sh/
 
 ### Session Management
 - tmux: https://github.com/tmux/tmux
 - zellij: https://zellij.dev/
+- sesh: https://github.com/joshmedeski/sesh
 
 ### File Navigation & Search
 - fzf: https://github.com/junegunn/fzf
@@ -92,6 +97,7 @@
 - fx: https://github.com/antonmedv/fx
 - yq: https://github.com/mikefarah/yq
 - delta: https://github.com/dandavison/delta
+- Miller: https://miller.readthedocs.io/
 
 ### System Monitoring
 - htop: https://htop.dev/
@@ -184,6 +190,7 @@
 - React Developer Tools: https://react.dev/learn/react-developer-tools
 - Vue.js DevTools: https://devtools.vuejs.org/
 - pdb: https://docs.python.org/3/library/pdb.html
+- rr: https://rr-project.org/
 - gdb: https://www.gnu.org/software/gdb/
 
 ### Performance Profiling
@@ -210,6 +217,7 @@
 - SonarQube: https://www.sonarqube.org/
 - CodeClimate: https://codeclimate.com/
 - Semgrep: https://semgrep.dev/
+- ast-grep: https://ast-grep.github.io/
 
 ## API Development & Testing
 
@@ -219,6 +227,7 @@
 - Bruno: https://www.usebruno.com/
 - Hoppscotch: https://hoppscotch.io/
 - HTTPie: https://httpie.io/
+- Hurl: https://hurl.dev/
 - curl: https://curl.se/
 
 ### API Documentation
@@ -394,6 +403,10 @@
 - Roam Research: https://roamresearch.com/
 - Logseq: https://logseq.com/
 
+### Desktop Utilities
+- Espanso: https://espanso.org/
+- DevToys: https://devtoys.app/
+
 ## Python Libraries & Tools
 
 ### Environment Management
@@ -422,6 +435,7 @@
 - coverage.py: https://coverage.readthedocs.io/
 - Hypothesis: https://hypothesis.readthedocs.io/
 - tox: https://tox.wiki/
+- pytest-testmon: https://www.testmon.org/
 
 ### Web & Data Apps
 - Streamlit: https://streamlit.io/

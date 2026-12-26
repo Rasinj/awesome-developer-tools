@@ -36,6 +36,9 @@ Version Control,Git Utilities,pre-commit,https://pre-commit.com/,Framework for m
 Version Control,Git Utilities,Git LFS,https://git-lfs.com/,Git extension for versioning large files
 Version Control,Git Utilities,commitizen,https://commitizen-tools.github.io/commitizen/,Tool for creating committing rules
 Version Control,Git Utilities,semantic-release,https://semantic-release.gitbook.io/,Automated version management and package publishing
+Version Control,Git Utilities,Worktrunk,https://worktrunk.dev/,Open a branch or pull request in its own Git worktree without stashing edits
+Version Control,Git Utilities,git-absorb,https://github.com/tummychow/git-absorb,Match staged edits to earlier commits and create fixup commits for review feedback
+Version Control,Git Utilities,Difftastic,https://difftastic.wilfred.me.uk/,Compare syntax trees to spot code changes in heavily reformatted diffs
 Terminal & Shell,Terminal Emulators,Alacritty,https://alacritty.org/,"Fast, cross-platform terminal emulator"
 Terminal & Shell,Terminal Emulators,kitty,https://sw.kovidgoyal.net/kitty/,"Fast, feature-rich GPU-based terminal emulator"
 Terminal & Shell,Terminal Emulators,WezTerm,https://wezfurlong.org/wezterm/,GPU-accelerated terminal emulator and multiplexer
@@ -47,8 +50,10 @@ Terminal & Shell,Shell Enhancement,Fish,https://fishshell.com/,Smart and user-fr
 Terminal & Shell,Shell Enhancement,Zsh,https://www.zsh.org/,Extended Bourne shell with improvements
 Terminal & Shell,Shell Enhancement,Oh My Zsh,https://ohmyz.sh/,Framework for managing Zsh configuration
 Terminal & Shell,Shell Enhancement,Starship,https://starship.rs/,"Fast, customizable prompt for any shell"
+Terminal & Shell,Shell Enhancement,Atuin,https://atuin.sh/,"Shell history replacement with full-text search, sync, and statistics"
 Terminal & Shell,Session Management,tmux,https://github.com/tmux/tmux,Terminal multiplexer for managing multiple terminal sessions in a single window
 Terminal & Shell,Session Management,zellij,https://zellij.dev/,Modern terminal workspace with multiplayer collaboration and floating panes
+Terminal & Shell,Session Management,sesh,https://github.com/joshmedeski/sesh,"Start or resume tmux sessions with project-specific windows, panes and commands"
 Terminal & Shell,File Navigation & Search,fzf,https://github.com/junegunn/fzf,Command-line fuzzy finder
 Terminal & Shell,File Navigation & Search,fd,https://github.com/sharkdp/fd,"Simple, fast alternative to find"
 Terminal & Shell,File Navigation & Search,ripgrep,https://github.com/BurntSushi/ripgrep,Fast line-oriented search tool
@@ -62,6 +67,7 @@ Terminal & Shell,Text Processing & Viewing,jq,https://github.com/jqlang/jq,Light
 Terminal & Shell,Text Processing & Viewing,fx,https://github.com/antonmedv/fx,Interactive JSON processor and filter with JavaScript expressions
 Terminal & Shell,Text Processing & Viewing,yq,https://github.com/mikefarah/yq,"Portable command-line YAML, JSON, XML, CSV, TOML processor"
 Terminal & Shell,Text Processing & Viewing,delta,https://github.com/dandavison/delta,Syntax-highlighting pager for git diff output with side-by-side views
+Terminal & Shell,Text Processing & Viewing,Miller,https://miller.readthedocs.io/,"Filter, join and summarize CSV, TSV and JSON records by field name in shell pipelines"
 Terminal & Shell,System Monitoring,htop,https://htop.dev/,Interactive process viewer and system monitor
 Terminal & Shell,System Monitoring,bottom,https://github.com/ClementTsang/bottom,Cross-platform graphical process monitor with customizable widgets
 Terminal & Shell,System Monitoring,procs,https://github.com/dalance/procs,Modern replacement for ps with colored output and search capabilities
@@ -122,6 +128,7 @@ Debugging & Profiling,Debuggers,Chrome DevTools,https://developer.chrome.com/doc
 Debugging & Profiling,Debuggers,React Developer Tools,https://react.dev/learn/react-developer-tools,Browser extension for debugging React
 Debugging & Profiling,Debuggers,Vue.js DevTools,https://devtools.vuejs.org/,Browser extension for debugging Vue.js
 Debugging & Profiling,Debuggers,pdb,https://docs.python.org/3/library/pdb.html,Built-in Python debugger for interactive debugging and code inspection
+Debugging & Profiling,Debuggers,rr,https://rr-project.org/,Record a Linux program once and replay failures in GDB with reverse execution
 Debugging & Profiling,Debuggers,gdb,https://www.gnu.org/software/gdb/,GNU debugger for C/C++
 Debugging & Profiling,Performance Profiling,Lighthouse,https://developers.google.com/web/tools/lighthouse,Web performance auditing tool
 Debugging & Profiling,Performance Profiling,WebPageTest,https://www.webpagetest.org/,Website performance testing
@@ -140,11 +147,13 @@ Code Quality & Linting,Linters & Formatters,Clippy,https://github.com/rust-lang/
 Code Quality & Linting,Code Analysis,SonarQube,https://www.sonarqube.org/,Static code analysis platform
 Code Quality & Linting,Code Analysis,CodeClimate,https://codeclimate.com/,Automated code review
 Code Quality & Linting,Code Analysis,Semgrep,https://semgrep.dev/,Static analysis tool for finding bugs
+Code Quality & Linting,Code Analysis,ast-grep,https://ast-grep.github.io/,Find and rewrite code across files using syntax patterns and placeholders
 API Development & Testing,API Testing,Postman,https://www.postman.com/,API development and testing platform
 API Development & Testing,API Testing,Insomnia,https://insomnia.rest/,HTTP and GraphQL client
 API Development & Testing,API Testing,Bruno,https://www.usebruno.com/,"Fast, git-friendly API client"
 API Development & Testing,API Testing,Hoppscotch,https://hoppscotch.io/,Open-source API development ecosystem
 API Development & Testing,API Testing,HTTPie,https://httpie.io/,Command-line HTTP client
+API Development & Testing,API Testing,Hurl,https://hurl.dev/,Chain HTTP requests and assert response values in repeatable plain-text tests
 API Development & Testing,API Testing,curl,https://curl.se/,Command-line tool for transferring data
 API Development & Testing,API Documentation,Swagger/OpenAPI,https://swagger.io/,API documentation framework
 API Development & Testing,API Documentation,Redoc,https://redoc.ly/,OpenAPI documentation generator
@@ -249,6 +258,8 @@ Productivity,Time Management,Focus,https://heyfocus.com/,Website and application
 Productivity,Note Taking,Obsidian,https://obsidian.md/,Knowledge management with bidirectional links
 Productivity,Note Taking,Roam Research,https://roamresearch.com/,Note-taking tool for networked thought
 Productivity,Note Taking,Logseq,https://logseq.com/,Open-source knowledge management
+Productivity,Desktop Utilities,Espanso,https://espanso.org/,Expand shortcuts into reusable snippets and fillable templates across desktop apps
+Productivity,Desktop Utilities,DevToys,https://devtoys.app/,"Format JSON, compare text and convert data offline in a desktop toolbox"
 Python Libraries & Tools,Environment Management,conda,https://docs.conda.io/,Package and environment management system for Python and other languages
 Python Libraries & Tools,Environment Management,virtualenv,https://virtualenv.pypa.io/,Virtual Python environment builder for dependency isolation
 Python Libraries & Tools,Environment Management,pipx,https://pypa.github.io/pipx/,Install and run Python applications in isolated environments
@@ -266,6 +277,7 @@ Python Libraries & Tools,Testing Extensions,pytest-cov,https://pytest-cov.readth
 Python Libraries & Tools,Testing Extensions,coverage.py,https://coverage.readthedocs.io/,Code coverage measurement tool for Python
 Python Libraries & Tools,Testing Extensions,Hypothesis,https://hypothesis.readthedocs.io/,Property-based testing library for writing powerful tests
 Python Libraries & Tools,Testing Extensions,tox,https://tox.wiki/,Automation tool for testing in multiple Python environments
+Python Libraries & Tools,Testing Extensions,pytest-testmon,https://www.testmon.org/,Use recorded dependencies to rerun tests affected by local Python changes
 Python Libraries & Tools,Web & Data Apps,Streamlit,https://streamlit.io/,Framework for building interactive data apps and dashboards rapidly
 Python Libraries & Tools,Web & Data Apps,Gradio,https://www.gradio.app/,Build and share machine learning demos and web apps quickly
 Python Libraries & Tools,Web & Data Apps,Reflex,https://reflex.dev/,Full-stack Python framework for building web apps without JavaScript

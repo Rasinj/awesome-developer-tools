@@ -235,6 +235,21 @@
               "name": "semantic-release",
               "url": "https://semantic-release.gitbook.io/",
               "description": "Automated version management and package publishing"
+            },
+            {
+              "name": "Worktrunk",
+              "url": "https://worktrunk.dev/",
+              "description": "Open a branch or pull request in its own Git worktree without stashing edits"
+            },
+            {
+              "name": "git-absorb",
+              "url": "https://github.com/tummychow/git-absorb",
+              "description": "Match staged edits to earlier commits and create fixup commits for review feedback"
+            },
+            {
+              "name": "Difftastic",
+              "url": "https://difftastic.wilfred.me.uk/",
+              "description": "Compare syntax trees to spot code changes in heavily reformatted diffs"
             }
           ]
         }
@@ -307,6 +322,11 @@
               "name": "Starship",
               "url": "https://starship.rs/",
               "description": "Fast, customizable prompt for any shell"
+            },
+            {
+              "name": "Atuin",
+              "url": "https://atuin.sh/",
+              "description": "Shell history replacement with full-text search, sync, and statistics"
             }
           ]
         },
@@ -322,6 +342,11 @@
               "name": "zellij",
               "url": "https://zellij.dev/",
               "description": "Modern terminal workspace with multiplayer collaboration and floating panes"
+            },
+            {
+              "name": "sesh",
+              "url": "https://github.com/joshmedeski/sesh",
+              "description": "Start or resume tmux sessions with project-specific windows, panes and commands"
             }
           ]
         },
@@ -397,6 +422,11 @@
               "name": "delta",
               "url": "https://github.com/dandavison/delta",
               "description": "Syntax-highlighting pager for git diff output with side-by-side views"
+            },
+            {
+              "name": "Miller",
+              "url": "https://miller.readthedocs.io/",
+              "description": "Filter, join and summarize CSV, TSV and JSON records by field name in shell pipelines"
             }
           ]
         },
@@ -787,6 +817,11 @@
               "description": "Built-in Python debugger for interactive debugging and code inspection"
             },
             {
+              "name": "rr",
+              "url": "https://rr-project.org/",
+              "description": "Record a Linux program once and replay failures in GDB with reverse execution"
+            },
+            {
               "name": "gdb",
               "url": "https://www.gnu.org/software/gdb/",
               "description": "GNU debugger for C/C++"
@@ -897,6 +932,11 @@
               "name": "Semgrep",
               "url": "https://semgrep.dev/",
               "description": "Static analysis tool for finding bugs"
+            },
+            {
+              "name": "ast-grep",
+              "url": "https://ast-grep.github.io/",
+              "description": "Find and rewrite code across files using syntax patterns and placeholders"
             }
           ]
         }
@@ -934,6 +974,11 @@
               "name": "HTTPie",
               "url": "https://httpie.io/",
               "description": "Command-line HTTP client"
+            },
+            {
+              "name": "Hurl",
+              "url": "https://hurl.dev/",
+              "description": "Chain HTTP requests and assert response values in repeatable plain-text tests"
             },
             {
               "name": "curl",
@@ -1647,6 +1692,21 @@
               "description": "Open-source knowledge management"
             }
           ]
+        },
+        {
+          "name": "Desktop Utilities",
+          "tools": [
+            {
+              "name": "Espanso",
+              "url": "https://espanso.org/",
+              "description": "Expand shortcuts into reusable snippets and fillable templates across desktop apps"
+            },
+            {
+              "name": "DevToys",
+              "url": "https://devtoys.app/",
+              "description": "Format JSON, compare text and convert data offline in a desktop toolbox"
+            }
+          ]
         }
       ]
     },
@@ -1762,6 +1822,11 @@
               "name": "tox",
               "url": "https://tox.wiki/",
               "description": "Automation tool for testing in multiple Python environments"
+            },
+            {
+              "name": "pytest-testmon",
+              "url": "https://www.testmon.org/",
+              "description": "Use recorded dependencies to rerun tests affected by local Python changes"
             }
           ]
         },
