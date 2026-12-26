@@ -104,6 +104,9 @@ Tools for tracking changes in code, collaborating with teams, and managing diffe
 - **[Git LFS](https://git-lfs.com/)** - Git extension for versioning large files
 - **[commitizen](https://commitizen-tools.github.io/commitizen/)** - Tool for creating committing rules
 - **[semantic-release](https://semantic-release.gitbook.io/)** - Automated version management and package publishing
+- **[Worktrunk](https://worktrunk.dev/)** - Open a branch or pull request in its own Git worktree without stashing edits
+- **[git-absorb](https://github.com/tummychow/git-absorb)** - Match staged edits to earlier commits and create fixup commits for review feedback
+- **[Difftastic](https://difftastic.wilfred.me.uk/)** - Compare syntax trees to spot code changes in heavily reformatted diffs
 
 
 ## Terminal & Shell
@@ -128,11 +131,13 @@ Command-line interfaces, terminal emulators, shells, and utilities that enhance 
 - **[Zsh](https://www.zsh.org/)** - Extended Bourne shell with improvements
 - **[Oh My Zsh](https://ohmyz.sh/)** - Framework for managing Zsh configuration
 - **[Starship](https://starship.rs/)** - Fast, customizable prompt for any shell
+- **[Atuin](https://atuin.sh/)** - Shell history replacement with full-text search, sync, and statistics
 
 
 ### Session Management
 - **[tmux](https://github.com/tmux/tmux)** - Terminal multiplexer for managing multiple terminal sessions in a single window
 - **[zellij](https://zellij.dev/)** - Modern terminal workspace with multiplayer collaboration and floating panes
+- **[sesh](https://github.com/joshmedeski/sesh)** - Start or resume tmux sessions with project-specific windows, panes and commands
 
 
 ### File Navigation & Search
@@ -152,6 +157,7 @@ Command-line interfaces, terminal emulators, shells, and utilities that enhance 
 - **[fx](https://github.com/antonmedv/fx)** - Interactive JSON processor and filter with JavaScript expressions
 - **[yq](https://github.com/mikefarah/yq)** - Portable command-line YAML, JSON, XML, CSV, TOML processor
 - **[delta](https://github.com/dandavison/delta)** - Syntax-highlighting pager for git diff output with side-by-side views
+- **[Miller](https://miller.readthedocs.io/)** - Filter, join and summarize CSV, TSV and JSON records by field name in shell pipelines
 
 
 ### System Monitoring
@@ -276,6 +282,7 @@ Tools for identifying bugs, analyzing code performance, memory usage, and optimi
 - **[React Developer Tools](https://react.dev/learn/react-developer-tools)** - Browser extension for debugging React
 - **[Vue.js DevTools](https://devtools.vuejs.org/)** - Browser extension for debugging Vue.js
 - **[pdb](https://docs.python.org/3/library/pdb.html)** - Built-in Python debugger for interactive debugging and code inspection
+- **[rr](https://rr-project.org/)** - Record a Linux program once and replay failures in GDB with reverse execution
 - **[gdb](https://www.gnu.org/software/gdb/)** - GNU debugger for C/C++
 
 
@@ -310,6 +317,7 @@ Static analysis tools, linters, and formatters that enforce coding standards, de
 - **[SonarQube](https://www.sonarqube.org/)** - Static code analysis platform
 - **[CodeClimate](https://codeclimate.com/)** - Automated code review
 - **[Semgrep](https://semgrep.dev/)** - Static analysis tool for finding bugs
+- **[ast-grep](https://ast-grep.github.io/)** - Find and rewrite code across files using syntax patterns and placeholders
 
 
 ## API Development & Testing
@@ -325,6 +333,7 @@ Tools for designing, building, testing, and documenting APIs including REST, Gra
 - **[Bruno](https://www.usebruno.com/)** - Fast, git-friendly API client
 - **[Hoppscotch](https://hoppscotch.io/)** - Open-source API development ecosystem
 - **[HTTPie](https://httpie.io/)** - Command-line HTTP client
+- **[Hurl](https://hurl.dev/)** - Chain HTTP requests and assert response values in repeatable plain-text tests
 - **[curl](https://curl.se/)** - Command-line tool for transferring data
 
 
@@ -568,6 +577,11 @@ Note-taking apps, task management tools, time tracking software, and utilities t
 - **[Logseq](https://logseq.com/)** - Open-source knowledge management
 
 
+### Desktop Utilities
+- **[Espanso](https://espanso.org/)** - Expand shortcuts into reusable snippets and fillable templates across desktop apps
+- **[DevToys](https://devtoys.app/)** - Format JSON, compare text and convert data offline in a desktop toolbox
+
+
 ## Python Libraries & Tools
 
 
@@ -605,6 +619,7 @@ Python-specific libraries, frameworks, and utilities for environment management 
 - **[coverage.py](https://coverage.readthedocs.io/)** - Code coverage measurement tool for Python
 - **[Hypothesis](https://hypothesis.readthedocs.io/)** - Property-based testing library for writing powerful tests
 - **[tox](https://tox.wiki/)** - Automation tool for testing in multiple Python environments
+- **[pytest-testmon](https://www.testmon.org/)** - Use recorded dependencies to rerun tests affected by local Python changes
 
 
 ### Web & Data Apps
