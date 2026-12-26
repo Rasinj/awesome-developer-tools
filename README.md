@@ -335,6 +335,7 @@ Tools for designing, building, testing, and documenting APIs including REST, Gra
 - **[HTTPie](https://httpie.io/)** - Command-line HTTP client
 - **[Hurl](https://hurl.dev/)** - Chain HTTP requests and assert response values in repeatable plain-text tests
 - **[curl](https://curl.se/)** - Command-line tool for transferring data
+- **[Kunavo AI API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser)** - Inspect redacted API errors to distinguish rate limits, quota issues and invalid endpoints
 
 
 ### API Documentation

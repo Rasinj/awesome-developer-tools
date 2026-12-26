@@ -229,6 +229,7 @@
 - HTTPie: https://httpie.io/
 - Hurl: https://hurl.dev/
 - curl: https://curl.se/
+- Kunavo AI API Error Diagnoser: https://kunavo.com/tools/api-error-diagnoser
 
 ### API Documentation
 - Swagger/OpenAPI: https://swagger.io/
