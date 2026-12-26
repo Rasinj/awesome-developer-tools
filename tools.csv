@@ -114,6 +114,7 @@ Testing,Testing Frameworks,Playwright,https://playwright.dev/,End-to-end testing
 Testing,Testing Frameworks,Cypress,https://www.cypress.io/,JavaScript end-to-end testing framework
 Testing,Testing Frameworks,pytest,https://pytest.org/,Python testing framework
 Testing,Testing Frameworks,JUnit,https://junit.org/,Unit testing framework for Java
+Testing,Testing Utilities,Agent QA,https://github.com/vostride/agent-qa,Agentic QA for natural-language web and mobile tests with persistent test memory
 Testing,Testing Utilities,Faker.js,https://fakerjs.dev/,Generate massive amounts of fake data
 Testing,Testing Utilities,Storybook,https://storybook.js.org/,Tool for building UI components in isolation
 Testing,Testing Utilities,Testing Library,https://testing-library.com/,Simple testing utilities for DOM testing
@@ -209,6 +210,7 @@ Monitoring & Logging,Application Monitoring,New Relic,https://newrelic.com/,Appl
 Monitoring & Logging,Application Monitoring,Sentry,https://sentry.io/,Error tracking and performance monitoring
 Monitoring & Logging,Application Monitoring,Grafana,https://grafana.com/,Open-source analytics and monitoring
 Monitoring & Logging,Application Monitoring,SigNoz,https://signoz.io/,"Open-source observability platform for metrics, logs, and traces"
+Monitoring & Logging,Application Monitoring,IsDownNow,https://isdownnow.com/,Check third-party service outages using public reports and provider status feeds
 Monitoring & Logging,Tracing & Observability,OpenTelemetry,https://opentelemetry.io/,"Open-source observability framework for traces, metrics, and logs"
 Monitoring & Logging,Tracing & Observability,Jaeger,https://www.jaegertracing.io/,Distributed tracing system
 Monitoring & Logging,Tracing & Observability,Grafana Tempo,https://grafana.com/oss/tempo/,High-scale distributed tracing backend

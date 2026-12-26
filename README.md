@@ -258,6 +258,7 @@ Frameworks and tools for writing, running, and managing different types of tests
 
 
 ### Testing Utilities
+- **[Agent QA](https://github.com/vostride/agent-qa)** - Agentic QA for natural-language web and mobile tests with persistent test memory
 - **[Faker.js](https://fakerjs.dev/)** - Generate massive amounts of fake data
 - **[Storybook](https://storybook.js.org/)** - Tool for building UI components in isolation
 - **[Testing Library](https://testing-library.com/)** - Simple testing utilities for DOM testing
@@ -465,6 +466,7 @@ Application performance monitoring, log aggregation, error tracking, and observa
 - **[Sentry](https://sentry.io/)** - Error tracking and performance monitoring
 - **[Grafana](https://grafana.com/)** - Open-source analytics and monitoring
 - **[SigNoz](https://signoz.io/)** - Open-source observability platform for metrics, logs, and traces
+- **[IsDownNow](https://isdownnow.com/)** - Check third-party service outages using public reports and provider status feeds
 
 
 ### Tracing & Observability
