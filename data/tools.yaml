@@ -426,6 +426,9 @@ categories:
             description: "Unit testing framework for Java"
       - name: "Testing Utilities"
         tools:
+          - name: "Agent QA"
+            url: "https://github.com/vostride/agent-qa"
+            description: "Agentic QA for natural-language web and mobile tests with persistent test memory"
           - name: "Faker.js"
             url: "https://fakerjs.dev/"
             description: "Generate massive amounts of fake data"
@@ -691,6 +694,9 @@ categories:
           - name: "Theia"
             url: "https://theia-ide.org/"
             description: "Cloud and desktop IDE platform built with modern web technologies"
+          - name: "AppWizzy"
+            url: "https://appwizzy.com/"
+            description: "AI web app development in a dedicated cloud VM with Git integration and browser-based editing"
       - name: "Project Scaffolding"
         tools:
           - name: "Cookiecutter"
@@ -785,6 +791,9 @@ categories:
           - name: "SigNoz"
             url: "https://signoz.io/"
             description: "Open-source observability platform for metrics, logs, and traces"
+          - name: "IsDownNow"
+            url: "https://isdownnow.com/"
+            description: "Check third-party service outages using public reports and provider status feeds"
       - name: "Tracing & Observability"
         tools:
           - name: "OpenTelemetry"

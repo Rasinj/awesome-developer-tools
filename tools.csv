@@ -114,6 +114,7 @@ Testing,Testing Frameworks,Playwright,https://playwright.dev/,End-to-end testing
 Testing,Testing Frameworks,Cypress,https://www.cypress.io/,JavaScript end-to-end testing framework
 Testing,Testing Frameworks,pytest,https://pytest.org/,Python testing framework
 Testing,Testing Frameworks,JUnit,https://junit.org/,Unit testing framework for Java
+Testing,Testing Utilities,Agent QA,https://github.com/vostride/agent-qa,Agentic QA for natural-language web and mobile tests with persistent test memory
 Testing,Testing Utilities,Faker.js,https://fakerjs.dev/,Generate massive amounts of fake data
 Testing,Testing Utilities,Storybook,https://storybook.js.org/,Tool for building UI components in isolation
 Testing,Testing Utilities,Testing Library,https://testing-library.com/,Simple testing utilities for DOM testing
@@ -184,6 +185,7 @@ Development Environments,Remote Development,VS Code Remote,https://code.visualst
 Development Environments,Remote Development,code-server,https://github.com/coder/code-server,VS Code in the browser running on a remote server
 Development Environments,Remote Development,JetBrains Gateway,https://www.jetbrains.com/remote-development/gateway/,Remote development solution for JetBrains IDEs
 Development Environments,Remote Development,Theia,https://theia-ide.org/,Cloud and desktop IDE platform built with modern web technologies
+Development Environments,Remote Development,AppWizzy,https://appwizzy.com/,AI web app development in a dedicated cloud VM with Git integration and browser-based editing
 Development Environments,Project Scaffolding,Cookiecutter,https://cookiecutter.readthedocs.io/,Command-line utility for creating projects from templates
 Development Environments,Project Scaffolding,Yeoman,https://yeoman.io/,Web application scaffolding tool with generator ecosystem
 Development Environments,Project Scaffolding,degit,https://github.com/Rich-Harris/degit,Straightforward project scaffolding without git history
@@ -208,6 +210,7 @@ Monitoring & Logging,Application Monitoring,New Relic,https://newrelic.com/,Appl
 Monitoring & Logging,Application Monitoring,Sentry,https://sentry.io/,Error tracking and performance monitoring
 Monitoring & Logging,Application Monitoring,Grafana,https://grafana.com/,Open-source analytics and monitoring
 Monitoring & Logging,Application Monitoring,SigNoz,https://signoz.io/,"Open-source observability platform for metrics, logs, and traces"
+Monitoring & Logging,Application Monitoring,IsDownNow,https://isdownnow.com/,Check third-party service outages using public reports and provider status feeds
 Monitoring & Logging,Tracing & Observability,OpenTelemetry,https://opentelemetry.io/,"Open-source observability framework for traces, metrics, and logs"
 Monitoring & Logging,Tracing & Observability,Jaeger,https://www.jaegertracing.io/,Distributed tracing system
 Monitoring & Logging,Tracing & Observability,Grafana Tempo,https://grafana.com/oss/tempo/,High-scale distributed tracing backend

@@ -258,6 +258,7 @@ Frameworks and tools for writing, running, and managing different types of tests
 
 
 ### Testing Utilities
+- **[Agent QA](https://github.com/vostride/agent-qa)** - Agentic QA for natural-language web and mobile tests with persistent test memory
 - **[Faker.js](https://fakerjs.dev/)** - Generate massive amounts of fake data
 - **[Storybook](https://storybook.js.org/)** - Tool for building UI components in isolation
 - **[Testing Library](https://testing-library.com/)** - Simple testing utilities for DOM testing
@@ -408,6 +409,7 @@ Tools for creating, managing, and maintaining consistent development environment
 - **[code-server](https://github.com/coder/code-server)** - VS Code in the browser running on a remote server
 - **[JetBrains Gateway](https://www.jetbrains.com/remote-development/gateway/)** - Remote development solution for JetBrains IDEs
 - **[Theia](https://theia-ide.org/)** - Cloud and desktop IDE platform built with modern web technologies
+- **[AppWizzy](https://appwizzy.com/)** - AI web app development in a dedicated cloud VM with Git integration and browser-based editing
 
 
 ### Project Scaffolding
@@ -464,6 +466,7 @@ Application performance monitoring, log aggregation, error tracking, and observa
 - **[Sentry](https://sentry.io/)** - Error tracking and performance monitoring
 - **[Grafana](https://grafana.com/)** - Open-source analytics and monitoring
 - **[SigNoz](https://signoz.io/)** - Open-source observability platform for metrics, logs, and traces
+- **[IsDownNow](https://isdownnow.com/)** - Check third-party service outages using public reports and provider status feeds
 
 
 ### Tracing & Observability
