@@ -1,5 +1,6 @@
 # Awesome Developer Tools 🛠️
 
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JavaScript/TypeScript bindings, ABI compatibility checks, Vite integration, and CI release validation (MIT).
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 A curated list of awesome tools, resources, and utilities that make developers' lives easier and more productive.
