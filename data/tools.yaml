@@ -374,6 +374,10 @@ categories:
     subcategories:
       - name: "General Build Systems"
         tools:
+          - name: "BloodKit"
+            url: "https://github.com/z99wE/BloodKit"
+            description: "Packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI checks, and CI release validation (CLI + GitHub Action)"
+
           - name: "CMake"
             url: "https://cmake.org/"
             description: "Cross-platform build system generator"
