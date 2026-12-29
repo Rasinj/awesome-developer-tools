@@ -460,6 +460,7 @@ Deployment, containerization, orchestration, and infrastructure management tools
 - **[GitLab CI](https://docs.gitlab.com/ee/ci/)** - Continuous integration service
 - **[Jenkins](https://www.jenkins.io/)** - Open-source automation server
 - **[Circle CI](https://circleci.com/)** - Continuous integration and delivery platform
+- **[Zipline](https://zipline.fast/)** - Managed Linux runners for GitHub Actions billed by the millisecond
 
 
 ## Monitoring & Logging
