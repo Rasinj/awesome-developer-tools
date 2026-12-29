@@ -214,6 +214,7 @@ DevOps & Infrastructure,CI/CD,GitHub Actions,https://github.com/features/actions
 DevOps & Infrastructure,CI/CD,GitLab CI,https://docs.gitlab.com/ee/ci/,Continuous integration service
 DevOps & Infrastructure,CI/CD,Jenkins,https://www.jenkins.io/,Open-source automation server
 DevOps & Infrastructure,CI/CD,Circle CI,https://circleci.com/,Continuous integration and delivery platform
+DevOps & Infrastructure,CI/CD,Zipline,https://zipline.fast/,Managed Linux runners for GitHub Actions billed by the millisecond
 Monitoring & Logging,Application Monitoring,Datadog,https://www.datadoghq.com/,Monitoring and analytics platform
 Monitoring & Logging,Application Monitoring,New Relic,https://newrelic.com/,Application performance monitoring
 Monitoring & Logging,Application Monitoring,Sentry,https://sentry.io/,Error tracking and performance monitoring

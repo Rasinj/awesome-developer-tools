@@ -796,6 +796,9 @@ categories:
           - name: "Circle CI"
             url: "https://circleci.com/"
             description: "Continuous integration and delivery platform"
+          - name: "Zipline"
+            url: "https://zipline.fast/"
+            description: "Managed Linux runners for GitHub Actions billed by the millisecond"
 
   - name: "Monitoring & Logging"
     id: "monitoring--logging"

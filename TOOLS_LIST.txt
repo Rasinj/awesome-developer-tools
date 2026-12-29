@@ -324,6 +324,7 @@
 - GitLab CI: https://docs.gitlab.com/ee/ci/
 - Jenkins: https://www.jenkins.io/
 - Circle CI: https://circleci.com/
+- Zipline: https://zipline.fast/
 
 ## Monitoring & Logging
 
