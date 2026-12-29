@@ -118,6 +118,7 @@ Command-line interfaces, terminal emulators, shells, and utilities that enhance 
 
 ### Terminal Emulators
 - **[Alacritty](https://alacritty.org/)** - Fast, cross-platform terminal emulator
+- **[AkiTTY](https://github.com/defai-digital/akitty)** - Mac terminal with detachable SSH workspaces and command review for coding agents
 - **[kitty](https://sw.kovidgoyal.net/kitty/)** - Fast, feature-rich GPU-based terminal emulator
 - **[WezTerm](https://wezfurlong.org/wezterm/)** - GPU-accelerated terminal emulator and multiplexer
 - **[Ghostty](https://ghostty.org/)** - Fast, native terminal emulator focused on performance
