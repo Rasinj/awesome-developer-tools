@@ -40,6 +40,7 @@ Version Control,Git Utilities,Worktrunk,https://worktrunk.dev/,Open a branch or 
 Version Control,Git Utilities,git-absorb,https://github.com/tummychow/git-absorb,Match staged edits to earlier commits and create fixup commits for review feedback
 Version Control,Git Utilities,Difftastic,https://difftastic.wilfred.me.uk/,Compare syntax trees to spot code changes in heavily reformatted diffs
 Terminal & Shell,Terminal Emulators,Alacritty,https://alacritty.org/,"Fast, cross-platform terminal emulator"
+Terminal & Shell,Terminal Emulators,AkiTTY,https://github.com/defai-digital/akitty,Mac terminal with detachable SSH workspaces and command review for coding agents
 Terminal & Shell,Terminal Emulators,kitty,https://sw.kovidgoyal.net/kitty/,"Fast, feature-rich GPU-based terminal emulator"
 Terminal & Shell,Terminal Emulators,WezTerm,https://wezfurlong.org/wezterm/,GPU-accelerated terminal emulator and multiplexer
 Terminal & Shell,Terminal Emulators,Ghostty,https://ghostty.org/,"Fast, native terminal emulator focused on performance"

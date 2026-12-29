@@ -269,6 +269,11 @@
               "description": "Fast, cross-platform terminal emulator"
             },
             {
+              "name": "AkiTTY",
+              "url": "https://github.com/defai-digital/akitty",
+              "description": "Mac terminal with detachable SSH workspaces and command review for coding agents"
+            },
+            {
               "name": "kitty",
               "url": "https://sw.kovidgoyal.net/kitty/",
               "description": "Fast, feature-rich GPU-based terminal emulator"
