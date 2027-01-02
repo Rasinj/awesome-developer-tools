@@ -179,6 +179,7 @@
 
 ### Testing Utilities
 - Agent QA: https://github.com/vostride/agent-qa
+- Cotton: https://www.heycotton.app/testing
 - Faker.js: https://fakerjs.dev/
 - Storybook: https://storybook.js.org/
 - Testing Library: https://testing-library.com/
