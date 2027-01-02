@@ -265,6 +265,7 @@ Frameworks and tools for writing, running, and managing different types of tests
 
 ### Testing Utilities
 - **[Agent QA](https://github.com/vostride/agent-qa)** - Agentic QA for natural-language web and mobile tests with persistent test memory
+- **[Cotton](https://www.heycotton.app/testing)** - Chrome extension that tests websites and identifies what triggers each bug
 - **[Faker.js](https://fakerjs.dev/)** - Generate massive amounts of fake data
 - **[Storybook](https://storybook.js.org/)** - Tool for building UI components in isolation
 - **[Testing Library](https://testing-library.com/)** - Simple testing utilities for DOM testing

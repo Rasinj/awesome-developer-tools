@@ -770,6 +770,11 @@
               "description": "Agentic QA for natural-language web and mobile tests with persistent test memory"
             },
             {
+              "name": "Cotton",
+              "url": "https://www.heycotton.app/testing",
+              "description": "Chrome extension that tests websites and identifies what triggers each bug"
+            },
+            {
               "name": "Faker.js",
               "url": "https://fakerjs.dev/",
               "description": "Generate massive amounts of fake data"
